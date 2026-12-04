@@ -1,0 +1,264 @@
+*{
+    margin: 0px;
+    font-family: "Kelly Slab", sans-serif;
+}
+body{
+    background-color: beige;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: white;
+    box-shadow: 0px 1px 15px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    color: black;
+    font-size: 25px;
+    text-decoration: none;
+    gap: 10px;
+}
+#check{
+    display: none;
+}
+.icons{
+    font-size: 25px;
+    cursor: pointer;
+    position: absolute;
+    right: 1%;
+    display: none;
+}
+.navLinks{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+.link{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+.link:hover{
+    color: rgb(8, 4, 55);
+}
+.hero{
+    display: flex;
+    align-items: center;
+    padding: 100px 5%;
+}
+.heroText{
+    flex: 1;
+    animation: fadein 1s ease-in ;
+}
+.heroTitle{
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+.heroPara{
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+.heroButton{
+    background-color: rgb(8, 4, 55);
+    color: white;
+    padding: 20px 15px;
+    border-radius: 20px;
+    transition: 1.5s;
+    cursor: pointer;
+}
+.heroButton:hover{
+    background-color: black;
+    transform: scale(1.2);
+}
+.heroImage{
+    flex: 1;
+}
+.furnitureImage{
+    width: 90%;
+    border-radius: 50px;
+
+}
+.products{
+    padding: 0px 5%;
+    text-align: center;
+}
+.productHead{
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+.productContainer{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: #efe7e0;
+    width: 300px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px;
+}
+.card:hover{
+    transform: translateY(-50px);
+    transition: 1s;
+}
+.cardImg{
+    width: 100%;
+    height: 450px;
+    border-radius: 25px;
+}
+.productName,.price{
+    margin: 10px 0px;
+}
+.productButton{
+    padding: 10px 15px;
+    background-color:rgb(8, 4, 55);
+    color: white;
+    border-radius: 15px;
+}
+.banner{
+    margin: 50px 0px;
+    padding: 0px 5%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(rgba(0,0,0,0.7)),url(./living.avif);
+    background-size: cover;
+    background-position: bottom;
+
+}
+.aboutHead{
+    font-size: 40px;
+    color: white;
+    margin-bottom: 40px;
+}
+.aboutPara{
+    font-size: 20px;
+    color: white;
+    margin-bottom: 20px;
+}
+.aboutButton{ 
+    font-size: 20px;
+    background-color: rgb(2, 9, 23);
+    color: rgb(246, 242, 242);
+    padding: 20px 15px;
+    border-radius: 20px;
+    border: black;
+    cursor: pointer;
+}
+.contact{
+    height: 200px;
+    background-color: rgb(251, 253, 255);
+    padding: 30px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 0px 15px;
+}
+.contacthead,.subhead{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.contactphn,.contactmail{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.socialicon{
+    margin-top: 20px;
+}
+.iconlink{
+    margin-right: 15px;
+    color: black;
+}
+.subbutton{
+    background-color: rgb(8, 4, 55);
+    color: white
+}
+.subinput{
+    width: 150px;
+}
+.footer{
+    background-color: rgb(8, 4, 55);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/* Animation */
+@keyframes fadein{
+    0%{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(opx);
+    }
+}
+
+
+
+
+
+
+
+/* Responsive */
+@media(max-width:768px){
+    .brand{
+        font-size: 15px;
+    }
+    .icons{
+        display: flex;
+    }
+    #cancelIcon{
+        display: none;
+    }
+    #check:checked~.icons #menuIcon{
+        display: none;
+    }
+    #check:checked~.icons #cancelIcon{
+        display: flex;
+    }
+    .navLinks{
+        display: none;
+        position: absolute;
+        top: 7%;
+        left: 0px;
+        width: 100%;
+        background-color: rgb(0,0,0,0.5);
+    }
+    .links{
+        line-height: 1.8rem;
+        text-align: center;
+    }
+    .link{
+        color: white;
+    }
+    #check:checked~.navLinks{
+        display: block;
+    }
+    .hero{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        margin-top: 20px;
+
+    }
+    .contact{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height:fit-content ;
+    }   
+}
